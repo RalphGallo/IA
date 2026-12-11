@@ -1,0 +1,16 @@
+=== COMPARAISON DES MODÈLES SUR LE JEU DE TEST BILINGUE (EN + FR) ===
+Nombre de messages de test : 2068
+
+--- MultinomialNB ---
+  Accuracy         : 98.21 %
+  Précision (Spam) : 98.69 %
+  Rappel (Spam)    : 86.92 %
+  F1-Score (Spam)  : 92.43 %
+  Matrice confusion: TN=1805 | FP=3 | FN=34 | TP=226
+
+--- LogisticRegression (balanced) ---
+  Accuracy         : 97.78 %
+  Précision (Spam) : 90.84 %
+  Rappel (Spam)    : 91.54 %
+  F1-Score (Spam)  : 91.19 %
+  Matrice confusion: TN=1784 | FP=24 | FN=22 | TP=238
